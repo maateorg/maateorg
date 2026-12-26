@@ -3,7 +3,7 @@
 <p align="center">
   <b>Mathematics + Software Engineering student · AI & backend developer</b><br>
   University of Oviedo (PCEO double degree, 4th year) · AcuPet Health S.L.<br>
-  📍 Avilés, Asturias, Spain
+  📍 Oviedo, Asturias, Spain
 </p>
 
 <p align="center">
@@ -64,12 +64,13 @@ What drives me is the bridge between the maths and the product: statistics, line
 | Project | What it is | Stack | Status |
 |---|---|---|---|
 | **[MathTexpedia](https://mathtexpedia.es/)** | Free study site for University of Oviedo students: notes, quizzes and interactive tools. I write notes and build new features with the help of Claude Code ([repo](https://github.com/PabloGarPe/latexmathpedia)). | Next.js · React · TypeScript · LaTeX | 🚧 Active |
-| **[Novex](https://github.com/fersuarezz/Novex)** | Sports-club management platform built with Scrum over 3 sprints. I owned facilities & bookings (map, bookings, cancellations, compensation) and staff leave & availability. | Java · Spring Boot · MariaDB · Docker · GitHub Actions | ✅ Done |
+| **[Novex](https://github.com/fersuarezz/Novex)** | Sports-club management platform built with Scrum over 3 sprints. I owned facilities & bookings (map, bookings, cancellations, compensation) and staff leave & availability. My PRs: [bookings](https://github.com/fersuarezz/Novex/pull/39), [cancellations](https://github.com/fersuarezz/Novex/pull/50), [compensation](https://github.com/fersuarezz/Novex/pull/56). | Java · Spring Boot · MariaDB · Docker · GitHub Actions | ✅ Done |
 | **higgs-signal-vs-background** | Machine learning to separate Higgs-boson signal from background in simulated particle-physics collisions: logistic regression vs XGBoost vs neural network, explained with SHAP. | Python · scikit-learn · XGBoost · PyTorch | 🚧 In progress |
 
 ### 🏆 Awards & highlights
 
-- 🥇 **Winner, DXC AI Hackathon 2023** (Avilés): AI model that detects complaints in incident and request tickets (>99.5%).
+- 🥇 **Winner, DXC AI Hackathon 2023** (Avilés): AI model that detects complaints in incident and request tickets (detection probability above 99.5%).
+- 🔬 **Winner, Incubadora de Sondeos y Experimentos 2022** (Asturias pre-university research contest): study of bias in machine-learning image classification.
 - 💼 **Intern → permanent developer** at AcuPet Health in 2026, while studying a double degree.
 - 🔄 **Scrum in practice**: three sprints as a developer in a four-person team, with branch-per-story, reviewed PRs and CI ([Novex](https://github.com/fersuarezz/Novex)).
 - 🌍 Spanish (native) · English (**Cambridge C1**).
@@ -82,4 +83,4 @@ What drives me is the bridge between the maths and the product: statistics, line
 
 ---
 
-<p align="center"><i>Open to job offers in data and AI.</i></p>
+<p align="center"><i>Open to internships, research opportunities and job offers in data and AI.</i></p>
