@@ -15,7 +15,7 @@
 
 ### 🧭 About me
 
-I study **Mathematics and Software Engineering** at the same time, and since January 2026 I work part-time as a **software developer at AcuPet Health**, where I build **AI-based solutions** and backend services and manage the team's virtual machine. I started there as an intern and was hired permanently.
+I study **Mathematics and Software Engineering** at the same time, and since January 2026 I work part-time as a **software developer at AcuPet Health**, where I build **AI-based solutions** and backend services and manage the team's virtual machine. I started there as an intern and was hired permanently. I also contribute to **[MathTexpedia](https://mathtexpedia.es/)**, a free study site made by and for University of Oviedo students.
 
 What drives me is the bridge between the maths and the product: statistics, linear algebra and numerical methods on one side, data pipelines, models and services that people actually use on the other. My goal is to work in **data analysis and artificial intelligence**.
 
@@ -23,7 +23,7 @@ What drives me is the bridge between the maths and the product: statistics, line
 
 - **Build AI-based solutions** for a real product at AcuPet Health.
 - **Develop backend services** and work with relational databases (PostgreSQL, MariaDB).
-- **Analyse data**: cleaning and exploring it with pandas, modelling with scikit-learn and PyTorch, reporting with Power BI.
+- **Analyse data**: cleaning and exploring it with pandas, modelling with scikit-learn, reporting with Power BI.
 - **Run the infrastructure**: Docker containers and the team's virtual machine.
 - **Work in a team with Scrum**: user stories, sprints, branch-per-story, code review and CI.
 - **Apply the maths**: statistics, linear algebra and numerical methods from my Mathematics degree.
@@ -63,6 +63,7 @@ What drives me is the bridge between the maths and the product: statistics, line
 
 | Project | What it is | Stack | Status |
 |---|---|---|---|
+| **[MathTexpedia](https://mathtexpedia.es/)** | Free study site for University of Oviedo students: notes, quizzes and interactive tools. I write notes and build new features with the help of Claude Code ([repo](https://github.com/PabloGarPe/latexmathpedia)). | Next.js · React · TypeScript · LaTeX | 🚧 Active |
 | **[Novex](https://github.com/fersuarezz/Novex)** | Sports-club management platform built with Scrum over 3 sprints. I owned facilities & bookings (map, bookings, cancellations, compensation) and staff leave & availability. | Java · Spring Boot · MariaDB · Docker · GitHub Actions | ✅ Done |
 | **higgs-signal-vs-background** | Machine learning to separate Higgs-boson signal from background in simulated particle-physics collisions: logistic regression vs XGBoost vs neural network, explained with SHAP. | Python · scikit-learn · XGBoost · PyTorch | 🚧 In progress |
 
@@ -75,9 +76,10 @@ What drives me is the bridge between the maths and the product: statistics, line
 
 ### 🌱 Currently
 
+- Writing notes and building interactive tools for [MathTexpedia](https://mathtexpedia.es/).
 - Building an ML pipeline on open particle-physics data (signal vs background classification).
 - Going deeper into **PyTorch** and **scikit-learn**, and into time-series forecasting.
 
 ---
 
-<p align="center"><i>Open to internships and research opportunities in data analysis and AI.</i></p>
+<p align="center"><i>Open to job offers in data and AI.</i></p>
