@@ -65,6 +65,7 @@ What drives me is the bridge between the maths and the product: statistics, line
 |---|---|---|---|
 | **[MathTexpedia](https://mathtexpedia.es/)** | Free study site for University of Oviedo students: notes, quizzes and interactive tools. I write notes and build new features with the help of Claude Code ([repo](https://github.com/PabloGarPe/latexmathpedia)). | Next.js · React · TypeScript · LaTeX | 🚧 Active |
 | **[Novex](https://github.com/fersuarezz/Novex)** | Sports-club management platform built with Scrum over 3 sprints. I owned facilities & bookings (map, bookings, cancellations, compensation) and staff leave & availability. My PRs: [bookings](https://github.com/fersuarezz/Novex/pull/39), [cancellations](https://github.com/fersuarezz/Novex/pull/50), [compensation](https://github.com/fersuarezz/Novex/pull/56). | Java · Spring Boot · MariaDB · Docker · GitHub Actions | ✅ Done |
+| **[Study Panel for Anki](https://github.com/maateorg/anki-study-panel)** | Open-source add-on for exam preparation: countdowns with daily goals, study metrics, weak spots and a Pomodoro timer, in five languages. | Python · Qt · SQL · GitHub Actions | ✅ Released |
 | **higgs-signal-vs-background** | Machine learning to separate Higgs-boson signal from background in simulated particle-physics collisions: logistic regression vs XGBoost vs neural network, explained with SHAP. | Python · scikit-learn · XGBoost · PyTorch | 🚧 In progress |
 
 ### 🏆 Awards & highlights
